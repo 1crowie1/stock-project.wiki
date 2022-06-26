@@ -1,11 +1,11 @@
 ### Social Media
 * Reddit 
-1. WSB 
-2. Stock
-3. Stockmarkets 
+> * WSB 
+> * Stock
+> * Stockmarkets 
 
 * Twitter
-- Reinforce sentiment of stock tickers
+> * Reinforce sentiment of stock tickers
 
 * CMC Gravity
 
